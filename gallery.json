@@ -1,0 +1,254 @@
+{
+    "events": [
+        {
+            "id": 1,
+            "title": "Algoritmalar ve Gelecek",
+            "description": "Kampüs günü etkinliği ve yapay zeka söyleşileri.",
+            "date": "07 Temmuz 2025",
+            "imageUrl": "web-images/algoritmalar-ve-gelecek.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Game Jam 2025",
+            "description": "48 saatlik oyun geliştirme maratonu.",
+            "date": "26-28 Eylül 2025",
+            "imageUrl": "web-images/gamejam-yarismacilar.jpg"
+        },
+        {
+            "id": 3,
+            "title": "Film Etkinliği",
+            "description": "Yapay zeka temalı film gösterimi ve analizi.",
+            "date": "18 Aralık 2025",
+            "imageUrl": "web-images/filmetkinligi.jpeg"
+        }
+    ],
+    "calendarEvents": [
+        {
+            "date": "2025-07-07",
+            "type": "Etkinlik"
+        },
+        {
+            "date": "2025-09-26",
+            "type": "Hackathon"
+        },
+        {
+            "date": "2025-09-27",
+            "type": "Hackathon"
+        },
+        {
+            "date": "2025-09-28",
+            "type": "Hackathon"
+        },
+        {
+            "date": "2025-12-18",
+            "type": "Etkinlik"
+        },
+        {
+            "date": "2025-10-05",
+            "type": "Toplantı"
+        },
+        {
+            "date": "2026-02-28",
+            "type": "Etkinlik"
+        },
+        {
+            "date": "2026-03-11",
+            "type": "Etkinlik"
+        },
+        {
+            "date": "2026-04-05",
+            "type": "Toplantı"
+        },
+        {
+            "date": "2026-04-10",
+            "type": "Toplantı"
+        },
+        {
+            "date": "2026-11-03",
+            "type": "Etkinlik"
+        },
+        {
+            "date": "2026-14-03",
+            "type": "Etkinlik"
+        },
+        {
+            "date": "2026-04-21",
+            "type": "Etkinlik"
+        }
+    ],
+    "gallery": [
+        {
+            "title": "Game Jam Ekibi",
+            "imageUrl": "web-images/gamejam-yonetim-ekibi.jpeg"
+        },
+        {
+            "title": "KBÜ Fest",
+            "imageUrl": "web-images/kbufest-yonetim-ekibi.jpeg"
+        },
+        {
+            "title": "Film Etkinliği",
+            "imageUrl": "web-images/filmetkinligi-yonetim.jpeg"
+        },
+        {
+            "title": "UNİDES Belge Teslim Töreni",
+            "imageUrl": "web-images/unides-belge-teslim-toreni.jpeg"
+        },
+        {
+            "title": "Toplantı",
+            "imageUrl": "web-images/toplantı-toplu.jpeg"
+        },
+        {
+            "title": "Yılbaşı Çekilişi",
+            "imageUrl": "web-images/cekilis-toplu.jpeg"
+        }
+    ],
+    "team": [
+        {
+            "name": "Halime DOĞAN",
+            "role": "head",
+            "department": "Yönetim",
+            "title": "Danışman",
+            "imageUrl": "images/ogr-gor-halime-dogan.png"
+        },
+        {
+            "name": "Tuncay Kayalar",
+            "role": "head",
+            "department": "Yönetim",
+            "title": "Başkan",
+            "imageUrl": "images/tuncay-kayalar.jpg"
+        },
+        {
+            "name": "Zikreddin Şık",
+            "role": "head",
+            "department": "Yönetim",
+            "title": "Başkan Yrd.",
+            "imageUrl": "images/zikreddin-sık.png"
+        },
+        {
+            "name": "Muhammed Halıcıoğlu",
+            "role": "head",
+            "department": "Sponsorluk ve Finans",
+            "imageUrl": "images/muhammet-halıcıoğlu.jpg"
+        },
+        {
+            "name": "Ömer Çınar Yaman",
+            "role": "member",
+            "department": "Sponsorluk ve Finans",
+            "imageUrl": "images/ömer-çınar-yaman.jpg"
+        },
+        {
+            "name": "Arda Yıldırım",
+            "role": "member",
+            "department": "Sponsorluk ve Finans",
+            "imageUrl": "images/arda-yıldırım.jpg"
+        },
+        {
+            "name": "Ferya Akar",
+            "role": "head",
+            "department": "Tasarım ve Medya",
+            "imageUrl": "images/ferya-akar.jpg"
+        },
+        {
+            "name": "Arda Taha Yamakcık",
+            "role": "member",
+            "department": "Tasarım ve Medya",
+            "imageUrl": "images/arda-taha-yamakcık.jpg"
+        },
+        {
+            "name": "Yusuf Çökren",
+            "role": "member",
+            "department": "Tasarım ve Medya",
+            "imageUrl": "images/yusuf-çökren.jpeg"
+        },
+        {
+            "name": "Mirsad Ceylan",
+            "role": "member",
+            "department": "Tasarım ve Medya",
+            "imageUrl": "images/mirsad-ceylan.jpg"
+        },
+        {
+            "name": "Emir Aksu",
+            "role": "head",
+            "department": "Etkinlik ve Lojistik",
+            "imageUrl": "images/emir-aksu.jpg"
+        },
+        {
+            "name": "İbrahim Aktan",
+            "role": "member",
+            "department": "Etkinlik ve Lojistik",
+            "imageUrl": "images/ibrahim-aktan.jpg"
+        },
+        {
+            "name": "Rahime Batak",
+            "role": "member",
+            "department": "Etkinlik ve Lojistik",
+            "imageUrl": "images/rahime-batak.jpg"
+        },
+        {
+            "name": "Eren Bahtiyar",
+            "role": "member",
+            "department": "Etkinlik ve Lojistik",
+            "imageUrl": "images/eren-bahtiyar.jpg"
+        },
+        {
+            "name": "Kerem Yakaner",
+            "role": "head",
+            "department": "Gönüllüler ve İK",
+            "imageUrl": "images/kerem-yakaner.jpg"
+        },
+        {
+            "name": "Meriç Altıok",
+            "role": "member",
+            "department": "Gönüllüler ve İK",
+            "imageUrl": "images/meriç-altıok.jpg"
+        },
+        {
+            "name": "Ebru Ergül",
+            "role": "member",
+            "department": "Gönüllüler ve İK",
+            "imageUrl": "images/ebru-ergül.jpg"
+        },
+        {
+            "name": "Alptekin Zengin",
+            "role": "member",
+            "department": "Gönüllüler ve İK",
+            "imageUrl": "images/alptekin-zengin.jpg"
+        },
+        {
+            "name": "Melda Karakurt",
+            "role": "member",
+            "department": "Gönüllüler ve İK",
+            "imageUrl": "images/melda-karakurt.jpg"
+        },
+        {
+            "name": "Nuray Türkcan",
+            "role": "member",
+            "department": "Gönüllüler ve İK",
+            "imageUrl": "images/nuray-türkcan.jpg"
+        },
+        {
+            "name": "Dilara Kara",
+            "role": "head",
+            "department": "İletişim",
+            "imageUrl": "images/dilara-kara.jpg"
+        },
+        {
+            "name": "Gülşen Pulat",
+            "role": "member",
+            "department": "İletişim",
+            "imageUrl": "images/gülşen-pulat.jpg"
+        },
+        {
+            "name": "Gamze Didar",
+            "role": "member",
+            "department": "İletişim",
+            "imageUrl": "images/gamze-didar.jpg"
+        },
+        {
+            "name": "Hasan Can Köse",
+            "role": "head",
+            "department": "Denetim Kurulu",
+            "imageUrl": "images/hasan-can-köse.jpg"
+        }
+    ]
+}

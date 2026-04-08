@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+
+    <title>Karabük Üniversitesi Yapay Zeka Kulübü | KBÜ YZ</title>
+    <meta name="description"
+        content="Karabük Üniversitesi Yapay Zeka Kulübü. Geleceği kodlayanların buluşma noktası. Python eğitimleri, hackathonlar ve yapay zeka projeleri.">
+    <meta name="keywords"
+        content="Karabük Üniversitesi, Yapay Zeka Kulübü, KBÜ YZ, AI Club, Yapay Zeka, Python, Hackathon, Yazılım Kulübü, KBÜ">
+    <meta name="author" content="KBÜ Yapay Zeka Kulübü">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Karabük Üniversitesi Yapay Zeka Kulübü">
+    <meta property="og:description"
+        content="Karabük Üniversitesi'nin en dinamik teknoloji kulübü. Aramıza katıl, geleceği bizimle şekillendir!">
+    <meta property="og:image" content="yz logolar/cok-logolu-header.png">
+
+    <link rel="preload" href="yz logolar/cok-logolu-header.png" as="image">
+
+    <link rel="stylesheet" href="style.css?v=2.8">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="shortcut icon" href="icons/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+
+    <script src="script.js?v=2.8" defer></script>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <nav class="container nav-content">
+            <a href="https://www.karabuk.edu.tr/" class="logo-box-group" aria-label="Ana Sayfaya Git">
+                <img src="yz logolar/kbü-kurumsal-logo.jpeg" alt="KBÜ Logo" width="67" height="67"
+                    class="logo-image univ-logo">
+                <img src="yz logolar/yazisiz-beyaz-logo.png" alt="Kulüp Logo" width="67" height="67"
+                    class="logo-image club-logo">
+
+                <div class="brand-text">
+                    <span class="text-xs-sub">Karabük Üniversitesi</span>
+                    <strong class="text-xl-bold">Yapay Zeka Kulübü</strong>
+                </div>
+            </a>
+            <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Mobil Menüyü Aç"
+                aria-expanded="false">☰</button>
+            <div class="nav-links">
+                <a href="#anasayfa" class="nav-link">Ana Sayfa</a>
+                <a href="#hakkimizda" class="nav-link">Hakkımızda</a>
+                <a href="#etkinlikler" class="nav-link">Etkinlikler</a>
+                <a href="#takvim" class="nav-link">Takvim</a>
+                <a href="#galeri" class="nav-link">Galeri</a>
+                <a href="#yonetim" class="nav-link">Yönetim</a>
+                <a href="#iletisim" class="nav-link">İletişim</a>
+                <div class="theme-switch-wrapper">
+                    <input type="checkbox" class="theme-checkbox" id="themeToggle"
+                        aria-label="Karanlık/Aydınlık Mod Değiştir">
+                </div>
+            </div>
+        </nav>
+        <div id="mobileNavOverlay" class="mobile-nav-overlay" aria-hidden="true">
+            <button id="closeMobileMenuBtn" class="close-menu-btn" aria-label="Menüyü Kapat">×</button>
+            <a href="#anasayfa" class="mobile-link">Ana Sayfa</a>
+            <a href="#hakkimizda" class="mobile-link">Hakkımızda</a>
+            <a href="#etkinlikler" class="mobile-link">Etkinlikler</a>
+            <a href="#takvim" class="mobile-link">Takvim</a>
+            <a href="#galeri" class="mobile-link">Galeri</a>
+            <a href="#yonetim" class="mobile-link">Yönetim</a>
+            <a href="#iletisim" class="mobile-link">İletişim</a>
+            <div style="margin-top: 2rem;">
+                <input type="checkbox" class="theme-checkbox" id="mobileThemeToggle"
+                    aria-label="Karanlık/Aydınlık Mod Değiştir Mobil">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="anasayfa" class="section-hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="heading-hero"></h1>
+                <p class="text-hero-sub">Yapay zeka teknolojilerini öğreniyor, geliştiriyor ve paylaşıyoruz.</p>
+                <button id="openJoinModalBtn" class="btn-primary" aria-haspopup="dialog">Kulübe Katıl</button>
+            </div>
+        </section>
+
+        <section id="hakkimizda" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">Hakkımızda</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <h3 class="sub-heading">Biz Kimiz?</h3>
+                        <p class="text-relaxed">Karabük Üniversitesi bünyesinde, yapay zeka ve veri bilimi alanlarına
+                            ilgi duyan öğrencileri bir araya getiren dinamik bir teknoloji üssüyüz.</p>
+                        <div class="stats-box" id="statsSection">
+                            <div class="stat-item"><strong class="stat-num" data-target="400">0</strong><span
+                                    class="stat-label">Aktif Üye</span></div>
+                            <div class="stat-item"><strong class="stat-num" data-target="25">0</strong><span
+                                    class="stat-label">Yönetim Ekibi</span></div>
+                        </div>
+                    </div>
+                    <div class="info-card fade-in-up">
+                        <h4 class="card-title">Faaliyetlerimiz</h4>
+                        <ul class="check-list">
+                            <li>Game-Jam & Hackathonlar</li>
+                            <li>Python & AI Atölyeleri</li>
+                            <li>Sektör Buluşmaları</li>
+                            <li>Teknik Geziler</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sss" class="section-padding" style="background: var(--bg-card-hover);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">Sıkça Sorulan Sorular</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item"><button class="faq-question" aria-expanded="false">Yazılım bilmem gerekiyor
+                            mu? <span class="icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer">
+                            <p>Hayır, başlangıç seviyesindeki eğitimlerimizle sıfırdan öğrenebilirsin.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question" aria-expanded="false">Üyelik ücretli mi? <span
+                                class="icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer">
+                            <p>Hayır, kulübümüze üyelik ve eğitimlerimiz tamamen ücretsizdir.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question" aria-expanded="false">Etkinlikler nerede? <span
+                                class="icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer">
+                            <p>Genellikle Bilişim MYO konferans salonunda veya online platformlarda.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="etkinlikler" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">Etkinlikler</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div id="eventsContainer" class="grid-events"></div>
+            </div>
+        </section>
+
+        <section id="takvim" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">Takvim</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div class="calendar-wrapper">
+                    <div class="calendar-header-row">
+                        <h3 id="calendarMonth" class="calendar-month-title"></h3>
+                        <div class="calendar-nav-btns">
+                            <button id="prevMonthBtn" aria-label="Önceki Ay">‹</button>
+                            <button id="nextMonthBtn" aria-label="Sonraki Ay">›</button>
+                        </div>
+                    </div>
+                    <div class="calendar-days-header">
+                        <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span>
+                    </div>
+                    <div id="calendarDays" class="calendar-grid"></div>
+                    <div class="calendar-legend">
+                        <div class="legend-item"><span class="legend-dot blue"></span>Toplantı</div>
+                        <div class="legend-item"><span class="legend-dot yellow"></span>Gezi</div>
+                        <div class="legend-item"><span class="legend-dot purple"></span>Etkinlik</div>
+                        <div class="legend-item"><span class="legend-dot red"></span>Hackathon</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">Galeri</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div id="galleryContainer" class="grid-gallery"></div>
+            </div>
+        </section>
+
+        <section id="yonetim" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">Yönetim ve Ekipler</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div id="teamFilters" class="team-filters"></div>
+                <div id="departmentsContainer" class="departments-wrapper"></div>
+            </div>
+        </section>
+
+        <section id="iletisim" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-section">İletişim</h2>
+                    <div class="divider-gradient"></div>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-card contact-info-card">
+                        <h3 style="color:var(--color-accent); margin-bottom: 1.5rem; font-size: 1.8rem;">Bize Ulaşın
+                        </h3>
+                        <h4 style="color: var(--text-main); font-size: 1.2rem; margin-bottom: 0.5rem;">📍 Adres</h4>
+                        <p style="color: var(--text-sub); margin-bottom: 2rem;">Karabük Üniversitesi<br>Bilişim
+                            Teknolojileri MYO</p>
+                        <h4 style="color: var(--text-main); font-size: 1.2rem; margin-bottom: 0.5rem;">✉️ E-Posta</h4>
+                        <p style="color: var(--text-sub);">kbuaiclub@gmail.com</p>
+                    </div>
+                    <div class="map-wrapper">
+                        <iframe title="KBÜ Harita" class="map-iframe"
+                            src="https://maps.google.com/maps?q=Karabük+Üniversitesi+Bilişim+Teknolojileri+Meslek+Yüksekokulu&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-sponsors">
+                <h4>Destekçilerimiz</h4>
+                <div class="sponsor-grid-mini">
+                    <div class="sponsor-item-mini"><img src="yz logolar/kbü-logo.png" alt="Karabük Üniversitesi"
+                            width="100" height="45"></div>
+                    <div class="sponsor-item-mini"><img src="yz logolar/tale-worlds.png" alt="TaleWorlds" width="100"
+                            height="45"></div>
+                    <div class="sponsor-item-mini"><img src="yz logolar/fiuby.jpg" alt="Fiuby" width="100" height="45">
+                    </div>
+                    <div class="sponsor-item-mini"><img src="yz logolar/oyun-sektoru-etkinlikleri.jpg" alt="OSE"
+                            width="100" height="45"></div>
+                    <div class="sponsor-item-mini"><img src="yz logolar/yobodobo.jpg" alt="Yobodobo" width="100"
+                            height="45"></div>
+
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="yz logolar/yz-logo-beyaz.png" alt="Kulüp Logosu" width="80" height="80"
+                        class="footer-logo">
+                    <h3>Yapay Zeka Kulübü</h3>
+                    <p>Geleceği kodlayanların buluşma noktası.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Hızlı Linkler</h4>
+                    <a href="#anasayfa">Ana Sayfa</a>
+                    <a href="#etkinlikler">Etkinlikler</a>
+                    <a href="#takvim">Takvim</a>
+                </div>
+                <div class="footer-col">
+                    <h4>İletişim</h4>
+                    <p>kbuaiclub@gmail.com</p>
+                    <p>Karabük Üniversitesi</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Bizi Takip Edin</h4>
+                    <div class="social-icons-group">
+                        <a href="https://instagram.com/yzkarabuk" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/company/yzkarabuk" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <a href="https://tiktok.com/@yzkarabuk" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                                <path
+                                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyright">© 2025 KBÜ Yapay Zeka Kulübü. Tüm hakları saklıdır.</div>
+        </div>
+    </footer>
+
+    <div id="joinModalOverlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button id="closeJoinModal" class="modal-close-btn" aria-label="Pencereyi Kapat">×</button>
+            <h3 id="modalTitle" style="color:var(--text-main); margin-bottom:1rem;">Aramıza Katıl</h3>
+            <p style="color:var(--text-sub); margin-bottom:2rem;">Teknoloji tutkunlarının buluşma noktasına hoş geldin!
+            </p>
+            <div style="display:flex; flex-direction:column; gap:1rem;">
+                <a href="https://chat.whatsapp.com/EmFWNdSg8xYCGtjGscFw80" target="_blank" rel="noopener noreferrer"
+                    class="btn-primary" style="background:#25D366; text-align:center;">💬 WhatsApp Grubuna Gel</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="lightboxOverlay" class="lightbox-overlay" role="dialog" aria-modal="true">
+        <button id="closeLightbox" class="lightbox-close" aria-label="Galeriyi Kapat">×</button>
+        <button id="prevLightbox" class="lightbox-nav lightbox-prev" aria-label="Önceki Görsel">‹</button>
+        <img id="lightboxImg" src="" alt="Büyütülmüş Görsel">
+        <button id="nextLightbox" class="lightbox-nav lightbox-next" aria-label="Sonraki Görsel">›</button>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Yukarı Çık">↑</button>
+</body>
+
+</html>
